@@ -1,0 +1,37 @@
+# Excluir la carpeta de endpoints generados
+agroflow-backend-endpoints/
+
+# Java/Maven
+/target/
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+bin/
+
+# Spring Boot
+/build/
+*.log
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Kubernetes
+*.kubeconfig
+
+# Varios
+.DS_Store
+*.swp
+*~
+agroflow-backend-endpoints.zip
+Evaluacion_conjunta.pdf
